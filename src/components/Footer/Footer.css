@@ -1,0 +1,154 @@
+.footer {
+  background: #2a5298; /* Changed from #0096c7 to #2a5298 */
+  color: white;
+  padding: 3rem 8%;
+  font-family: "Poppins", sans-serif;
+}
+
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 2rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+  padding-bottom: 2rem;
+}
+
+.footer-left h2 {
+  color: #90e0ef;
+  margin-bottom: 0.8rem;
+}
+
+.footer-left p {
+  max-width: 300px;
+  font-size: 0.95rem;
+  color: white;
+}
+
+.footer-links h3,
+.footer-contact h3 {
+  color: #90e0ef;
+  margin-bottom: 1rem;
+}
+
+.footer-links ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-links li {
+  margin-bottom: 0.5rem;
+}
+
+.footer-links a {
+  color: white;
+  text-decoration: none;
+  transition: color 0.3s;
+  cursor: pointer;
+}
+
+.footer-links a:hover {
+  color: #00b4d8;
+}
+
+/* Contact Items Styling */
+.contact-item {
+  display: flex;
+  align-items: center;
+  margin-bottom: 1rem;
+  gap: 0.8rem;
+}
+
+.contact-icon {
+  width: 20px;
+  height: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0.9;
+}
+
+/* For SVG icons - make them white */
+.contact-icon svg {
+  width: 100%;
+  height: 100%;
+  fill: white; /* Make all SVG icons white */
+}
+
+/* For emoji icons */
+.contact-icon:not(svg) {
+  font-size: 18px;
+  color: white; /* Make emoji icons white */
+}
+
+.contact-item span {
+  color: white;
+  transition: color 0.3s ease;
+  font-size: 0.95rem;
+}
+
+.contact-item:hover span {
+  color: #00b4d8;
+}
+
+.contact-item:hover .contact-icon svg {
+  fill: #00b4d8; /* Change SVG color on hover */
+}
+
+.contact-item:hover .contact-icon:not(svg) {
+  color: #00b4d8; /* Change emoji color on hover */
+}
+
+.footer-bottom {
+  text-align: center;
+  padding-top: 1rem;
+  font-size: 0.9rem;
+  color: #b5d5ff;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .footer-container {
+    flex-direction: column;
+    text-align: center;
+  }
+  .footer-left p {
+    margin-left: 50px;
+  }
+  
+  .contact-item {
+    justify-content: center;
+  }
+  
+  .footer-links ul {
+    display: flex;
+    justify-content: center;
+    gap: 2rem;
+    flex-wrap: wrap;
+  }
+  
+  .footer-links li {
+    margin-bottom: 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .footer {
+    padding: 2rem 5%;
+  }
+  
+  .footer-left p {
+    margin-left: 0;
+    max-width: 100%;
+  }
+  
+  .contact-item {
+    gap: 0.5rem;
+  }
+  
+  .contact-icon {
+    width: 18px;
+    height: 18px;
+  }
+}

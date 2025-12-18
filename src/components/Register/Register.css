@@ -1,0 +1,144 @@
+.register {
+  text-align: center;
+  padding: 20px;
+}
+
+.register h2 {
+  color: #023e8a;
+  margin-bottom: 25px;
+  font-size: 28px;
+}
+
+.register input {
+  width: 100%;
+  padding: 15px;
+  margin: 12px 0;
+  border-radius: 10px;
+  border: 2px solid #e0e0e0;
+  font-size: 16px;
+  box-sizing: border-box;
+  transition: all 0.3s ease;
+  background: #f8f9fa;
+}
+
+.register input:focus {
+  outline: none;
+  border-color: #0077b6;
+  background: white;
+  box-shadow: 0 0 0 3px rgba(0, 119, 182, 0.1);
+  transform: translateY(-2px);
+}
+
+.register input:hover {
+  border-color: #0077b6;
+}
+
+.register button {
+  width: 100%;
+  padding: 15px;
+  background: linear-gradient(135deg, #0077b6, #0096c7);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 600;
+  margin-top: 15px;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 15px rgba(0, 119, 182, 0.3);
+}
+
+.register button:hover {
+  background: linear-gradient(135deg, #023e8a, #0077b6);
+  transform: translateY(-3px);
+  box-shadow: 0 6px 20px rgba(0, 119, 182, 0.4);
+}
+
+.register button:active {
+  transform: translateY(-1px);
+}
+
+.register p {
+  margin-top: 20px;
+  color: #666;
+  font-size: 14px;
+}
+
+.register span {
+  color: #0077b6;
+  cursor: pointer;
+  font-weight: 600;
+  transition: color 0.3s ease;
+}
+
+.register span:hover {
+  color: #023e8a;
+  text-decoration: underline;
+}
+
+.error-message {
+  color: #e63946;
+  background: rgba(230, 57, 70, 0.1);
+  padding: 10px;
+  border-radius: 5px;
+  margin: 10px 0;
+  border-left: 3px solid #e63946;
+  font-size: 0.9rem;
+}
+
+/* Tablet - 768px and below */
+@media (max-width: 768px) {
+  .register {
+    padding: 15px;
+  }
+
+  .register h2 {
+    font-size: 24px;
+    margin-bottom: 20px;
+  }
+
+  .register input {
+    padding: 12px;
+    font-size: 14px;
+    margin: 10px 0;
+  }
+
+  .register button {
+    padding: 12px;
+    font-size: 14px;
+    margin-top: 10px;
+  }
+
+  .register p {
+    font-size: 13px;
+  }
+}
+
+/* Mobile - 480px and below */
+@media (max-width: 480px) {
+  .register {
+    padding: 10px;
+  }
+
+  .register h2 {
+    font-size: 20px;
+    margin-bottom: 15px;
+  }
+
+  .register input {
+    padding: 10px;
+    font-size: 13px;
+    margin: 8px 0;
+  }
+
+  .register button {
+    padding: 10px;
+    font-size: 13px;
+    margin-top: 8px;
+  }
+
+  .register p {
+    font-size: 12px;
+    margin-top: 15px;
+  }
+}

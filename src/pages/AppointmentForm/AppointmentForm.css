@@ -1,0 +1,518 @@
+.appointment-form-container {
+  max-width: 1000px;
+  margin: 80px auto 0;
+  padding: 2rem;
+  min-height: calc(100vh - 80px);
+  box-sizing: border-box;
+  overflow-x: hidden;
+  width: 100%;
+}
+
+.appointment-header {
+  text-align: center;
+  margin-bottom: 3rem;
+  padding: 2rem;
+  background: linear-gradient(135deg, #0077b6, #023e8a);
+  color: white;
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(0, 119, 182, 0.3);
+  box-sizing: border-box;
+}
+
+.appointment-header h1 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  font-weight: 700;
+}
+
+.appointment-header p {
+  font-size: 1.2rem;
+  opacity: 0.9;
+  margin: 0;
+}
+
+.appointment-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  align-items: start;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* Doctor Card Styles */
+.doctor-card {
+  background: white;
+  border-radius: 15px;
+  padding: 2rem;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  border: 1px solid #e0e0e0;
+  overflow: hidden;
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 100%;
+}
+
+.doctor-image-container {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 1.5rem;
+  width: 100%;
+}
+
+.doctor-image {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #c1c2c2;
+  max-width: 100%;
+}
+
+.doctor-info h3 {
+  color: #023e8a;
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+  word-wrap: break-word;
+}
+
+.specialty {
+  color: #0077b6;
+  font-size: 1.1rem;
+  font-weight: 500;
+  margin-bottom: 1rem;
+  padding: 0.5rem 1rem;
+  background: #f0f8ff;
+  border-radius: 20px;
+  display: inline-block;
+  max-width: 100%;
+  word-wrap: break-word;
+}
+
+.doctor-details {
+  margin: 1rem 0;
+}
+
+.detail-item {
+  display: flex;
+  justify-content: space-between;
+  margin: 0.5rem 0;
+  padding: 0.5rem;
+  background: #f8f9fa;
+  border-radius: 8px;
+}
+
+.detail-label {
+  font-weight: 600;
+  color: #333;
+}
+
+.detail-value {
+  color: #0077b6;
+}
+
+.detail-value.fee {
+  font-weight: 700;
+  color: #e63946;
+}
+
+.doctor-description {
+  color: #666;
+  line-height: 1.6;
+  margin-top: 1rem;
+  text-align: center;
+  word-wrap: break-word;
+}
+
+/* Booking Form Styles */
+.booking-form {
+  background: white;
+  border-radius: 15px;
+  padding: 2rem;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+  border: 1px solid #e0e0e0;
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 100%;
+}
+
+.booking-form h2 {
+  color: #023e8a;
+  text-align: center;
+  margin-bottom: 2rem;
+  font-size: 1.8rem;
+  font-weight: 600;
+  word-wrap: break-word;
+}
+
+.form-group {
+  margin-bottom: 1.5rem;
+  width: 100%;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 0.5rem;
+  color: #333;
+  font-weight: 600;
+  font-size: 1rem;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 12px 15px;
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: all 0.3s ease;
+  box-sizing: border-box;
+  max-width: 100%;
+  font-family: inherit;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: #0077b6;
+  box-shadow: 0 0 0 3px rgba(0, 119, 182, 0.1);
+}
+
+.form-group textarea {
+  resize: vertical;
+  min-height: 80px;
+}
+
+/* Payment Section */
+.payment-section {
+  background: #f8f9fa;
+  padding: 1.5rem;
+  border-radius: 10px;
+  margin: 1.5rem 0;
+  border-left: 4px solid #0077b6;
+}
+
+.payment-section h3 {
+  color: #023e8a;
+  margin-bottom: 1rem;
+  font-size: 1.3rem;
+}
+
+.fee-summary {
+  background: white;
+  padding: 1rem;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+  border: 1px solid #e0e0e0;
+}
+
+.fee-item, .fee-total {
+  display: flex;
+  justify-content: space-between;
+  margin: 0.5rem 0;
+}
+
+.fee-total {
+  border-top: 2px solid #0077b6;
+  padding-top: 0.5rem;
+  font-weight: 700;
+  font-size: 1.1rem;
+  color: #023e8a;
+}
+
+.payment-options {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.payment-option {
+  display: flex;
+  align-items: center;
+  padding: 1rem;
+  border: 2px solid #e0e0e0;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  background: white;
+}
+
+.payment-option:hover {
+  border-color: #0077b6;
+  background: #f0f8ff;
+}
+
+.payment-option input[type="radio"] {
+  margin-right: 1rem;
+  accent-color: #0077b6;
+}
+
+.payment-icon {
+  margin: 0 1rem;
+  padding: 0.5rem;
+  background: #f8f9fa;
+  border-radius: 6px;
+  font-size: 1.2rem;
+}
+
+.card-details {
+  background: white;
+  padding: 1rem;
+  border-radius: 8px;
+  margin-top: 1rem;
+  border: 1px solid #e0e0e0;
+}
+
+.card-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1rem;
+}
+
+/* Confirm Button */
+.confirm-btn {
+  width: 100%;
+  padding: 15px;
+  background: linear-gradient(135deg, #0077b6, #023e8a);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-top: 1rem;
+  box-sizing: border-box;
+  max-width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.confirm-btn:hover:not(:disabled) {
+  background: linear-gradient(135deg, #023e8a, #0077b6);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(0, 119, 182, 0.3);
+}
+
+.confirm-btn:active {
+  transform: translateY(0);
+}
+
+.confirm-btn:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.confirm-btn:disabled:hover {
+  transform: none;
+  box-shadow: none;
+}
+
+/* Security Note */
+.security-note {
+  text-align: center;
+  color: #666;
+  font-size: 0.9rem;
+  margin-top: 1rem;
+}
+
+/* Spinner */
+.spinner {
+  width: 16px;
+  height: 16px;
+  border: 2px solid transparent;
+  border-top: 2px solid white;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+/* Error and Info Messages */
+.error-text {
+  color: #e63946;
+  font-size: 0.9rem;
+  margin-top: 0.5rem;
+  font-weight: 500;
+}
+
+.info-text {
+  color: #0077b6;
+  font-size: 0.9rem;
+  margin-top: 0.5rem;
+  font-weight: 500;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .appointment-form-container {
+    padding: 1rem;
+    margin: 60px auto 0;
+  }
+
+  .appointment-header {
+    padding: 1.5rem;
+    margin-bottom: 2rem;
+  }
+
+  .appointment-header h1 {
+    font-size: 2rem;
+  }
+
+  .appointment-header p {
+    font-size: 1.1rem;
+  }
+
+  .appointment-content {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+
+  .doctor-card,
+  .booking-form {
+    padding: 1.5rem;
+    width: 100%;
+    margin: 0 auto;
+  }
+
+  .doctor-image {
+    width: 140px;
+    height: 140px;
+  }
+
+  .booking-form h2 {
+    font-size: 1.6rem;
+  }
+
+  .payment-options {
+    gap: 0.5rem;
+  }
+  
+  .payment-option {
+    padding: 0.75rem;
+  }
+  
+  .card-row {
+    grid-template-columns: 1fr;
+  }
+  
+  .payment-section {
+    padding: 1rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .appointment-form-container {
+    padding: 0.75rem;
+    margin: 70px auto 0;
+  }
+
+  .appointment-header {
+    padding: 1.25rem;
+  }
+
+  .appointment-header h1 {
+    font-size: 1.8rem;
+  }
+
+  .appointment-header p {
+    font-size: 1rem;
+  }
+
+  .doctor-card,
+  .booking-form {
+    padding: 1.25rem;
+  }
+
+  .doctor-image {
+    width: 120px;
+    height: 120px;
+  }
+
+  .doctor-info h3 {
+    font-size: 1.3rem;
+  }
+
+  .booking-form h2 {
+    font-size: 1.4rem;
+  }
+
+  .form-group input,
+  .form-group select,
+  .form-group textarea {
+    padding: 10px 12px;
+  }
+
+  .confirm-btn {
+    padding: 12px;
+    font-size: 1rem;
+  }
+
+  .payment-section h3 {
+    font-size: 1.2rem;
+  }
+}
+
+/* Very Small Phones - 360px and below */
+@media (max-width: 360px) {
+  .appointment-form-container {
+    padding: 0.5rem;
+  }
+
+  .doctor-card,
+  .booking-form {
+    padding: 1rem;
+  }
+
+  .doctor-image {
+    width: 100px;
+    height: 100px;
+  }
+
+  .doctor-info h3 {
+    font-size: 1.2rem;
+  }
+
+  .specialty {
+    font-size: 1rem;
+  }
+
+  .payment-section {
+    padding: 0.75rem;
+  }
+}
+
+/* Animation */
+.appointment-content {
+  animation: fadeInUp 0.6s ease-out;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Focus states for accessibility */
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus,
+.confirm-btn:focus {
+  outline: 2px solid #0077b6;
+  outline-offset: 2px;
+}
